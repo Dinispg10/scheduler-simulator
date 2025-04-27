@@ -1,0 +1,5 @@
+ID,Arrival,Burst,Start,End,Waiting,Turnaround,Priority
+0,0,5,0,5,0,5,2
+1,2,3,5,8,3,6,1
+2,4,1,8,9,4,5,3
+3,6,7,9,16,3,10,2
